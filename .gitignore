@@ -1,0 +1,43 @@
+
+# sanal ortam
+venv/
+.venv/
+ 
+# python cache
+__pycache__/
+*.pyc
+ 
+# egitim ciktilari (buyuk dosyalar: model agirliklari, grafikler)
+# istersen belirli bir best.pt dosyasini "git add -f <yol>" ile zorla ekleyebilirsin
+runs/
+ 
+# roboflow'dan export edilen veri seti (goruntuler + etiketler, tekrar
+# uretilebilir + kisisel fotograf iceriyor olabilir)
+dataset/
+ 
+# foto_cek.py ile cekilen ham fotograflar (kisisel - bilek/kunye goruntuleri)
+veri/
+ 
+# flask uygulamasinin calisirken olusturdugu yuklenen dosyalar
+static/uploads/
+ 
+# botlarin calisirken olusturdugu debug ekran goruntuleri
+son_okunan_grid.png
+yakalanan_grid.png
+ 
+# yolo_sayac.py'nin ciktisi
+cikti.mp4
+ 
+# ultralytics'in ilk kullanimda otomatik indirdigi hazir model agirliklari
+# (senin egittigin ozel modeller degil, herkes ayni dosyayi indirebilir).
+# Kendi egittigin bir .pt dosyasini bilerek eklemek istersen:
+# "git add -f dosya_adi.pt"
+*.pt
+ 
+# roboflow'dan indirilen ham veri seti zip'i (dataset/ ile ayni icerik +
+# kisisel fotograf iceriyor)
+kunye-tespit.v1i.yolov8.zip
+ 
+# ilk_test.py'nin indirdigi ornek gorsel
+bus.jpg
+ 

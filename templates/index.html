@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kunye Tespit</title>
+</head>
+<body>
+    <h1>Kunye Tespit Web Uygulamasi</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required>
+        <button type="submit">Tespit Et</button>
+    </form>
+
+    {% if result_image %}
+        <h2>Sonuc:</h2>
+        <img src="{{ url_for('static', filename='uploads/' + result_image) }}" width="500">
+    {% endif %}
+</body>
+</html>
